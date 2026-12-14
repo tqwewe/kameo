@@ -80,7 +80,7 @@ tracing-opentelemetry = { version = "0.32", optional = true }
 criterion = { version = "0.8", features = ["async_tokio"] }
 kameo_actors = { path = "actors" }
 libp2p = { version = "0.57.0", features = ["serde"] }
-metrics-exporter-prometheus = "0.18"
+metrics-exporter-prometheus = "0.19"
 tokio = { version = "1", features = [
   "macros",
   "rt",
